@@ -24,7 +24,8 @@ html.lenis,html.lenis body{height:auto}
 .lenis-smooth{scroll-behavior:auto!important}
 html.loading{overflow:hidden}
 body{background:#020308;color:var(--cream);font-family:'Hind Vadodara',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
+main img{pointer-events:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* ---------- fixed layers ---------- */
@@ -614,6 +615,8 @@ const AB=(function(){
   const stop=()=>{if(st.auto||st.done)return;st.pour=false;hint.textContent='👆 લોટા પર આંગળી દબાવી રાખો';};
   ['pointerup','pointercancel','lostpointercapture'].forEach(ev=>sec.addEventListener(ev,stop));
   sec.addEventListener('contextmenu',e=>e.preventDefault());
+  // stop the phone's own long-press actions (photo preview, text loupe) while the ritual is on
+  sec.addEventListener('touchstart',e=>{if(!st.done&&document.documentElement.classList.contains('ritual')&&!e.target.closest('button,a')&&e.cancelable)e.preventDefault();},{passive:false});
   sec.querySelector('.ab-skip').addEventListener('click',()=>{if(st.done)return;audio();if(AC&&AC.state==='suspended')AC.resume();st.auto=true;st.pour=true;hint.textContent='જળ અર્પણ થઈ રહ્યું છે…';});
   function reveal(){
     if(st.done)return;st.done=true;st.pour=false;bell();if(navigator.vibrate)navigator.vibrate([40,60,120]);petalsRain(48);
