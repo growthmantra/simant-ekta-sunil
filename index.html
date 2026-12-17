@@ -14,10 +14,21 @@
 <link rel="preload" as="image" href="art/1_doors.webp" fetchpriority="high">
 <link rel="preload" as="image" href="art/2_kailash_night.webp">
 <link rel="preload" as="image" href="art/title1.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600&family=Noto+Serif+Gujarati:wght@400;500;700;800&family=Rasa:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="fonts/nsg-guj.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/hv400-guj.woff2" crossorigin>
 <style>
+/* fonts are kept with the invite (no Google link), so every phone shows the same letters */
+@font-face{font-family:'Noto Serif Gujarati';src:url(fonts/nsg-guj.woff2) format('woff2');font-weight:400 800;font-style:normal;font-display:block;unicode-range:U+0951-0952, U+0964-0965, U+0A80-0AFF, U+200C-200D, U+20B9, U+25CC, U+A830-A839}
+@font-face{font-family:'Noto Serif Gujarati';src:url(fonts/nsg-lat.woff2) format('woff2');font-weight:400 800;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Rasa';src:url(fonts/rasa-guj.woff2) format('woff2');font-weight:300 700;font-style:normal;font-display:block;unicode-range:U+0951-0952, U+0964-0965, U+0A80-0AFF, U+200C-200D, U+20B9, U+25CC, U+A830-A839}
+@font-face{font-family:'Rasa';src:url(fonts/rasa-lat.woff2) format('woff2');font-weight:300 700;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Hind Vadodara';src:url(fonts/hv400-guj.woff2) format('woff2');font-weight:400;font-style:normal;font-display:block;unicode-range:U+0951-0952, U+0964-0965, U+0A80-0AFF, U+200C-200D, U+20B9, U+25CC, U+A830-A839}
+@font-face{font-family:'Hind Vadodara';src:url(fonts/hv400-lat.woff2) format('woff2');font-weight:400;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Hind Vadodara';src:url(fonts/hv500-guj.woff2) format('woff2');font-weight:500;font-style:normal;font-display:block;unicode-range:U+0951-0952, U+0964-0965, U+0A80-0AFF, U+200C-200D, U+20B9, U+25CC, U+A830-A839}
+@font-face{font-family:'Hind Vadodara';src:url(fonts/hv500-lat.woff2) format('woff2');font-weight:500;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Hind Vadodara';src:url(fonts/hv600-guj.woff2) format('woff2');font-weight:600;font-style:normal;font-display:block;unicode-range:U+0951-0952, U+0964-0965, U+0A80-0AFF, U+200C-200D, U+20B9, U+25CC, U+A830-A839}
+@font-face{font-family:'Hind Vadodara';src:url(fonts/hv600-lat.woff2) format('woff2');font-weight:600;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+
 :root{--gold:#f1cf74;--ink:#05060f;--cream:#f5ecd8;--muted:#d6c8a8;--col:min(100vw,480px)}
 *{box-sizing:border-box;margin:0;padding:0}
 html.lenis,html.lenis body{height:auto}
@@ -270,7 +281,7 @@ html.ritual #abhishek{touch-action:none}
 /* ---------- rsvp shine border + countdown tick ---------- */
 @property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
 .rsvp-card,.close-card{position:relative;isolation:isolate}
-.rsvp-card::before,.close-card::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.6px;background:conic-gradient(from var(--a),transparent 0 62%,#c38f2c 72%,#fff6d2 80%,#f1cf74 86%,transparent 96%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spinA 5s linear infinite;pointer-events:none}
+.rsvp-card::before,.close-card::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.6px;background:linear-gradient(160deg,#fff2c4,#d9a441 30%,#8a5a14 55%,#e8bd5a 78%,#fff0c0);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
 @keyframes spinA{to{--a:360deg}}
 .cd b.tick{animation:tick .5s cubic-bezier(.2,.8,.2,1)}
 @keyframes tick{from{transform:translateY(-35%) scale(1.1);opacity:.2}to{transform:none;opacity:1}}
@@ -655,7 +666,7 @@ window.scrollTo(0,0);
 async function preloadRest(){for(const i of document.querySelectorAll('img[loading=lazy]')){i.loading='eager';try{await i.decode();}catch(e){}}}
 function ready(){
   const imgs=[...document.querySelectorAll('.door img,.kailash,.h-title img,.mahadev')].map(i=>{i.loading='eager';return i;}).map(i=>i.decode?i.decode().catch(()=>{}):Promise.resolve());
-  return Promise.race([Promise.all([...imgs,document.fonts?document.fonts.ready:Promise.resolve()]),new Promise(r=>setTimeout(r,5000))]);
+  return Promise.race([Promise.all([...imgs,...(document.fonts?["800 40px 'Noto Serif Gujarati'","700 22px 'Noto Serif Gujarati'","400 16px 'Hind Vadodara'","600 16px 'Hind Vadodara'","600 18px Rasa"].map(f=>document.fonts.load(f,'સીમંત આ').catch(()=>{})):[]),document.fonts?document.fonts.ready:Promise.resolve()]),new Promise(r=>setTimeout(r,6000))]);
 }
 
 if(!window.gsap||!window.ScrollTrigger){
