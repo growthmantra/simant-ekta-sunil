@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Gold test</title>
+<style>
+@font-face{font-family:'NSG';src:url(fonts/nsg-guj.woff2) format('woff2');font-weight:400 800;font-display:block;unicode-range:U+0951-0952,U+0964-0965,U+0A80-0AFF,U+200C-200D,U+20B9,U+25CC,U+A830-A839}
+@font-face{font-family:'NSG';src:url(fonts/nsg-lat.woff2) format('woff2');font-weight:400 800;font-display:block;unicode-range:U+0000-00FF}
+body{margin:0;padding:14px;background:#140f24;color:#eee;font-family:system-ui,sans-serif}
+.ua{font-size:11px;color:#aaa;word-break:break-all;margin-bottom:10px}
+.row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #2c2540}
+.n{flex:none;width:34px;height:34px;border-radius:50%;background:#fff;color:#000;font:700 18px system-ui;display:flex;align-items:center;justify-content:center}
+.t{font-family:'NSG',serif;font-weight:800;font-size:24px;line-height:1.5}
+/* 1 · current (exact copy) */
+.v1{position:relative;isolation:isolate;display:inline-block;padding:.3em .14em .22em;margin:-.3em -.14em -.22em;color:#7a4c0e;-webkit-text-fill-color:#7a4c0e;text-shadow:0 .03em 0 #5c3808,0 .055em 0 #3e2505,0 .08em .02em #241503,0 .14em .22em rgba(0,0,0,.55)}
+.v1::before,.v1::after{content:attr(data-t);position:absolute;inset:0;padding:inherit;white-space:inherit;pointer-events:none}
+.v1::before{color:#fff6d6;-webkit-text-fill-color:#fff6d6;text-shadow:none;transform:translateY(-.06em)}
+.v1::after{z-index:1;transform:translateY(-.035em);text-shadow:none;color:transparent;-webkit-text-fill-color:transparent;-webkit-background-clip:text;background-clip:text;background-image:linear-gradient(110deg,transparent 41%,rgba(255,255,255,.85) 48%,#fff 50%,rgba(255,255,255,.85) 52%,transparent 59%),linear-gradient(180deg,#fff4c8 5%,#ffe28e 18%,#f8c74a 31%,#e8a72a 42%,#fff2c4 49%,#ffd96c 53%,#efb437 62%,#cb8b1d 74%,#9a6110 83%,#dcae4a 92%,#ffeaa9 100%);background-size:260% 100%,100% 100%;background-position:120% 0,0 0;animation:foil 7s ease-in-out infinite}
+@keyframes foil{0%,70%{background-position:120% 0,0 0}90%,100%{background-position:-20% 0,0 0}}
+/* 2 · gradient face only */
+.v2{display:inline-block;color:transparent;-webkit-text-fill-color:transparent;-webkit-background-clip:text;background-clip:text;background-image:linear-gradient(180deg,#fff4c8 5%,#ffe28e 18%,#f8c74a 31%,#e8a72a 42%,#fff2c4 49%,#ffd96c 53%,#efb437 62%,#cb8b1d 74%,#9a6110 83%,#dcae4a 92%,#ffeaa9 100%)}
+/* 3 · solid gold + shadow */
+.v3{color:#f3c75a;text-shadow:0 -1px 0 #fff3c4,0 1px 0 #a8701a,0 2px 0 #6b440d,0 3px 4px rgba(0,0,0,.6)}
+/* 4 · current without the light rim */
+.v4{position:relative;isolation:isolate;display:inline-block;padding:.3em .14em .22em;margin:-.3em -.14em -.22em;color:#7a4c0e;-webkit-text-fill-color:#7a4c0e;text-shadow:0 .03em 0 #5c3808,0 .055em 0 #3e2505,0 .08em .02em #241503,0 .14em .22em rgba(0,0,0,.55)}
+.v4::after{content:attr(data-t);position:absolute;inset:0;padding:inherit;z-index:1;text-shadow:none;transform:translateY(-.035em);color:transparent;-webkit-text-fill-color:transparent;-webkit-background-clip:text;background-clip:text;background-image:linear-gradient(180deg,#fff4c8 5%,#ffe28e 18%,#f8c74a 31%,#e8a72a 42%,#fff2c4 49%,#ffd96c 53%,#efb437 62%,#cb8b1d 74%,#9a6110 83%,#dcae4a 92%,#ffeaa9 100%)}
+/* 5 · SVG gradient text */
+svg text{font-family:'NSG',serif;font-weight:800;font-size:24px}
+
+.sl{position:relative;isolation:isolate;display:inline-block;padding:.3em .14em .22em;margin:-.3em -.14em -.22em;color:#5a3708;-webkit-text-fill-color:#5a3708}
+.sl::before,.sl::after{content:attr(data-t);position:absolute;inset:0;padding:inherit;pointer-events:none;text-shadow:none}
+.sl::after{z-index:1;color:transparent;-webkit-text-fill-color:transparent;-webkit-background-clip:text;background-clip:text;background-image:linear-gradient(180deg,#fff4c8 5%,#ffe28e 18%,#f8c74a 31%,#e8a72a 42%,#fff2c4 49%,#ffd96c 53%,#efb437 62%,#cb8b1d 74%,#9a6110 83%,#dcae4a 92%,#ffeaa9 100%)}
+.v7{text-shadow:0 .03em 0 #3e2505,0 .06em .05em rgba(0,0,0,.55)}
+.v7::before{color:rgba(255,246,214,.75);-webkit-text-fill-color:rgba(255,246,214,.75);transform:translateY(-.02em)}
+.v7::after{transform:translateY(-.012em)}
+.v8{text-shadow:0 .035em 0 #3e2505,0 .07em .06em rgba(0,0,0,.55)}
+.v8::before{content:none}
+.v9{font-weight:700!important;text-shadow:0 .03em 0 #3e2505,0 .06em .05em rgba(0,0,0,.55)}
+.v9::before{color:rgba(255,246,214,.75);-webkit-text-fill-color:rgba(255,246,214,.75);transform:translateY(-.02em)}
+.v9::after{transform:translateY(-.012em)}
+</style>
+</head>
+<body>
+<div class="ua" id="ua"></div>
+<div class="row"><span class="n">1</span><span class="t v1" data-t="નાથાલાલ & પુષ્પાબેન જોશી">નાથાલાલ &amp; પુષ્પાબેન જોશી</span></div>
+<div class="row"><span class="n">2</span><span class="t v2">નાથાલાલ &amp; પુષ્પાબેન જોશી</span></div>
+<div class="row"><span class="n">3</span><span class="t v3">નાથાલાલ &amp; પુષ્પાબેન જોશી</span></div>
+<div class="row"><span class="n">4</span><span class="t v4" data-t="નાથાલાલ & પુષ્પાબેન જોશી">નાથાલાલ &amp; પુષ્પાબેન જોશી</span></div>
+<div class="row"><span class="n">5</span><svg width="300" height="44" viewBox="0 0 300 44"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset=".05" stop-color="#fff4c8"/><stop offset=".31" stop-color="#f8c74a"/><stop offset=".49" stop-color="#fff2c4"/><stop offset=".62" stop-color="#efb437"/><stop offset=".83" stop-color="#9a6110"/><stop offset="1" stop-color="#ffeaa9"/></linearGradient></defs><text x="2" y="34" fill="#3e2505">નાથાલાલ &amp; પુષ્પાબેન જોશી</text><text x="2" y="32.5" fill="url(#g)">નાથાલાલ &amp; પુષ્પાબેન જોશી</text></svg></div>
+<div class="row"><span class="n">6</span><span class="t" style="color:#f3c75a">નાથાલાલ &amp; પુષ્પાબેન જોશી</span></div>
+<div class="row"><span class="n">7</span><span class="t sl v7" data-t="નાથાલાલ & પુષ્પાબેન જોશી">નાથાલાલ &amp; પુષ્પાબેન જોશી</span></div>
+<div class="row"><span class="n">8</span><span class="t sl v8" data-t="નાથાલાલ & પુષ્પાબેન જોશી">નાથાલાલ &amp; પુષ્પાબેન જોશી</span></div>
+<div class="row"><span class="n">9</span><span class="t sl v9" data-t="નાથાલાલ & પુષ્પાબેન જોશી">નાથાલાલ &amp; પુષ્પાબેન જોશી</span></div>
+<script>
+document.getElementById('ua').textContent=navigator.userAgent+' · dpr '+devicePixelRatio;
+document.fonts&&document.fonts.ready.then(()=>{document.getElementById('ua').textContent+=' · font '+(document.fonts.check("800 24px NSG","ન")?'ok':'missing');});
+</script>
+</body>
+</html>
