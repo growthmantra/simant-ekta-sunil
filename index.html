@@ -226,7 +226,8 @@ html.ritual #abhishek{touch-action:none}
 /* 8 · sunrise */
 .sun{position:absolute;left:55%;top:47%;width:150%;aspect-ratio:1;z-index:1;border-radius:50%;background:radial-gradient(circle,rgba(255,222,160,.85),rgba(255,170,100,.3) 25%,rgba(255,140,90,0) 55%);opacity:0;pointer-events:none}
 .sun-dark{position:absolute;inset:0;z-index:1;background:#0a0820;opacity:.55;pointer-events:none}
-.close-text{position:absolute;left:0;right:0;top:6%;z-index:5;text-align:center;padding:0 18px}
+#closing{height:auto;min-height:100vh;min-height:100svh}
+.close-text{position:relative;z-index:5;text-align:center;padding:max(40px,6vh) 18px 84px}
 .har{font-family:'Noto Serif Gujarati',serif;font-weight:800;font-size:clamp(44px,13vw,64px);line-height:1.3}
 .har .wd{margin:-.3em -.07em -.22em}
 .close-text .tripundra{margin:6px auto 40px}
@@ -236,6 +237,13 @@ html.ritual #abhishek{touch-action:none}
 .cc-orn{display:block;width:176px;height:auto;margin:6px auto 2px;filter:drop-shadow(0 3px 5px rgba(0,0,0,.6))}
 .nimantrak span{display:block;font-size:13px;letter-spacing:.5px;color:var(--gold);font-weight:600}
 .nimantrak b{font-family:'Noto Serif Gujarati',serif;font-weight:800;font-size:clamp(29px,8.6vw,36px);line-height:1.35}
+.family{margin-top:14px;padding-top:14px;border-top:1px dashed rgba(212,168,74,.4)}
+.family .rel{display:block;font-size:12.5px;font-weight:600;letter-spacing:.5px;color:var(--gold);opacity:.9}
+.fam-main b{font-family:'Noto Serif Gujarati',serif;font-weight:800;font-size:clamp(20px,6vw,25px);line-height:1.45}
+.fam-row{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;margin-top:12px}
+.fam-row b{display:block;font-family:'Noto Serif Gujarati',serif;font-weight:700;font-size:16.5px;line-height:1.45;color:#f6e7c1}
+.kids{margin-top:12px;padding-top:12px;border-top:1px dashed rgba(212,168,74,.25);font-size:15px;line-height:1.6;color:#efe3c8}
+.kids em{display:block;margin-top:4px;font-style:normal;font-size:14px;color:var(--gold)}
 .tahuko{margin-top:14px;padding-top:14px;border-top:1px dashed rgba(212,168,74,.4);font-size:15.5px;line-height:1.6;color:#efe3c8}
 .tahuko span{display:inline-block;margin-bottom:6px;padding:3px 14px;border-radius:999px;background:linear-gradient(180deg,#f8e09a,#c99532);color:#2a1a05;font-weight:700;font-size:13px;letter-spacing:1px}
 .tahuko em{display:block;margin-top:4px;font-style:normal;font-size:14px;color:var(--gold)}
@@ -488,7 +496,15 @@ html.ritual #abhishek{touch-action:none}
       <p class="aatur"><span class="foil" data-t="આપના આગમનની">આપના આગમનની</span><br><span class="foil" data-t="આતુરતાથી રાહ જોઈએ છીએ">આતુરતાથી રાહ જોઈએ છીએ</span></p>
       <img class="cc-orn" src="art/orn_div.webp" alt="">
       <p class="nimantrak"><span>નિમંત્રક</span><b class="foil" data-t="સમસ્ત જોશી પરિવાર">સમસ્ત જોશી પરિવાર</b></p>
+      <div class="family">
+        <p class="fam-main"><span class="rel">દાદા-દાદી</span><b class="foil" data-t="નાથાલાલ &amp; પુષ્પાબેન જોશી">નાથાલાલ &amp; પુષ્પાબેન જોશી</b></p>
+        <div class="fam-row">
+          <p><span class="rel">કાકા-કાકી</span><b>રોહિત &amp; નિમિષા</b></p>
+          <p><span class="rel">ફઈ-ફુઆ</span><b>મિતલ &amp; મહેશ</b></p>
+        </div>
+      </div>
       <p class="tahuko"><span>ટહુકો</span><br>મારી મમ્મીના ખોળો ભરવાના આ શુભ પ્રસંગે<br>આપ સૌ જરૂર પધારજો<em>— આપનો નાનકડો મહેમાન 👣</em></p>
+      <p class="kids">નાનકડા મહેમાન, જલ્દી આવ…<br>અમારે તારી સાથે રમવું છે! 🎈<em>— મનશ્રી, કાવ્યા અને હેત</em></p>
     </div>
   </div>
   <p class="foot"><span class="foil" data-t="ૐ નમઃ શિવાય">ૐ નમઃ શિવાય</span></p>
