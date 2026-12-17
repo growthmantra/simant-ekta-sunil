@@ -717,13 +717,14 @@ if(!window.gsap||!window.ScrollTrigger){
     .to({},{duration:.25});
 
   // 2 · Mahadev: darkness lifts, halo glows, words light up
-  gsap.timeline({scrollTrigger:{trigger:'#blessing',start:'top top',end:'+=220%',scrub:1,pin:true,anticipatePin:1}})
-    .fromTo('.mahadev',{scale:1.18},{scale:1,duration:1.2,ease:'none'},0)
-    .to('.bl-dark',{opacity:0,duration:.5},0)
-    .to('.halo-glow',{opacity:1,duration:.5},.25)
-    .to('.rays',{opacity:.9,duration:.5},.3)
-    .to('.reveal-words .w',{opacity:1,stagger:.07,duration:.22},.55)
-    .to({},{duration:.3});
+  gsap.timeline({scrollTrigger:{trigger:'#blessing',start:'top top',end:'+=110%',scrub:.6,pin:true,anticipatePin:1}})
+    .fromTo('.mahadev',{scale:1.18},{scale:1,duration:1,ease:'none'},0)
+    .to('.bl-dark',{opacity:0,duration:.3},0)
+    .to('.halo-glow',{opacity:1,duration:.35},.1)
+    .to('.rays',{opacity:.9,duration:.35},.12)
+    .fromTo('.reveal-words',{y:24},{y:-8,duration:1,ease:'none'},0)
+    .to('.reveal-words .w',{opacity:1,stagger:.05,duration:.18},.15)
+    .to({},{duration:.12});
 
   // generic fade-ups
   gsap.utils.toArray('[data-reveal]').forEach(el=>gsap.from(el,{y:40,opacity:0,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%',...play}}));
