@@ -47,7 +47,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 #stars{position:fixed;inset:0;z-index:-2;pointer-events:none}
 #sparks{position:fixed;inset:0;z-index:45;pointer-events:none}
 #progress{position:fixed;top:0;left:calc(50% - var(--col)/2);width:var(--col);height:3px;z-index:60;background:linear-gradient(90deg,#9c6b1c,#f3d27a,#9c6b1c);transform-origin:0 50%;transform:scaleX(0)}
-.app{position:relative;max-width:480px;margin:0 auto;box-shadow:0 0 90px rgba(0,0,0,.7)}
+.app{position:relative;max-width:480px;margin:0 auto;box-shadow:0 0 90px rgba(0,0,0,.7);overflow-x:hidden;overflow-x:clip}
 
 /* ---------- loader ---------- */
 #loader{position:fixed;inset:0;z-index:100;display:grid;place-content:center;justify-items:center;gap:14px;background:#04050c;text-align:center}
@@ -451,7 +451,7 @@ html.ritual #abhishek{touch-action:none}
         <div class="ev-med"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 12C34 12 22 24 22 40C22 61 50 88 50 88C50 88 78 61 78 40C78 24 66 12 50 12Z" fill="url(#g-gold)"/><circle cx="50" cy="40" r="11" fill="#0b1230"/><ellipse cx="50" cy="90" rx="16" ry="3" fill="#000" opacity=".35"/></svg></div>
         <h3>સ્થળ</h3>
         <p class="ev-place">થાનકી ભાઈની વંડી</p>
-        <p class="ev-desc">દેવજી ચોક, છાયા – ૩૬૦૫૭૮</p>
+        <p class="ev-desc">દેવજી ચોક, છાયા, ૩૬૦૫૭૮</p>
         <a class="jbtn ruby" href="https://www.google.com/maps/dir//Chhaya+Mul+Thanki+Samaj,+360578,+Vacha+Ram+Nagar,+Chhaya,+Porbandar,+Gujarat+360575/@21.643264,69.6385536,14z/data=!4m8!4m7!1m0!1m5!1m1!1s0x39563493c2c2f86f:0xf8ae58c4047eec5f!2m2!1d69.6377056!2d21.6280943?hl=en-IN&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener"><i class="gem"></i><span class="foil" data-t="નકશો ખોલો">નકશો ખોલો</span><i class="gem"></i><i class="drop"></i></a>
       </article>
     </div>
@@ -478,7 +478,6 @@ html.ritual #abhishek{touch-action:none}
     <p>આપના આવવાથી અમારો આનંદ બમણો થશે</p>
     <div class="rsvp-btns">
       <a class="jbtn ruby" href="https://wa.me/919898902958?text=%E0%AA%9C%E0%AA%AF%20%E0%AA%AE%E0%AA%B9%E0%AA%BE%E0%AA%A6%E0%AB%87%E0%AA%B5%20%F0%9F%99%8F%0A%E0%AA%8F%E0%AA%95%E0%AA%A4%E0%AA%BE%20%26%20%E0%AA%B8%E0%AB%81%E0%AA%A8%E0%AB%80%E0%AA%B2%E0%AA%A8%E0%AA%BE%20%E0%AA%B8%E0%AB%80%E0%AA%AE%E0%AA%82%E0%AA%A4%20%E0%AA%B8%E0%AA%82%E0%AA%B8%E0%AB%8D%E0%AA%95%E0%AA%BE%E0%AA%B0%20%28%E0%AB%A7%E0%AB%AD%20%E0%AA%9C%E0%AA%BE%E0%AA%A8%E0%AB%8D%E0%AA%AF%E0%AB%81%E0%AA%86%E0%AA%B0%E0%AB%80%20%E0%AB%A8%E0%AB%A6%E0%AB%A8%E0%AB%AD%29%20%E0%AA%AE%E0%AA%BE%E0%AA%82%20%E0%AA%85%E0%AA%AE%E0%AB%87%20%E0%AA%9C%E0%AA%B0%E0%AB%82%E0%AA%B0%20%E0%AA%86%E0%AA%B5%E0%AB%80%E0%AA%B6%E0%AB%81%E0%AA%82.%0A%0A%E0%AA%A8%E0%AA%BE%E0%AA%AE%3A%20" target="_blank" rel="noopener"><i class="gem"></i><span class="foil" data-t="જરૂર આવીશું">જરૂર આવીશું</span><i class="gem"></i><i class="drop"></i></a>
-      <a class="jbtn emerald" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E0%AA%B8%E0%AB%80%E0%AA%AE%E0%AA%82%E0%AA%A4+%E0%AA%B8%E0%AA%82%E0%AA%B8%E0%AB%8D%E0%AA%95%E0%AA%BE%E0%AA%B0+%C2%B7+%E0%AA%8F%E0%AA%95%E0%AA%A4%E0%AA%BE+%26+%E0%AA%B8%E0%AB%81%E0%AA%A8%E0%AB%80%E0%AA%B2&amp;dates=20270117T033000Z%2F20270117T173000Z&amp;location=%E0%AA%A5%E0%AA%BE%E0%AA%A8%E0%AA%95%E0%AB%80+%E0%AA%AD%E0%AA%BE%E0%AA%88%E0%AA%A8%E0%AB%80+%E0%AA%B5%E0%AA%82%E0%AA%A1%E0%AB%80%2C+%E0%AA%A6%E0%AB%87%E0%AA%B5%E0%AA%9C%E0%AB%80+%E0%AA%9A%E0%AB%8B%E0%AA%95%2C+%E0%AA%9B%E0%AA%BE%E0%AA%AF%E0%AA%BE+360578&amp;details=%E0%AA%B8%E0%AA%B5%E0%AA%BE%E0%AA%B0%E0%AB%87+%E0%AB%AF%3A%E0%AB%A6%E0%AB%A6+%E0%AA%B6%E0%AB%8D%E0%AA%B0%E0%AB%80+%E0%AA%B8%E0%AA%A4%E0%AB%8D%E0%AA%AF%E0%AA%A8%E0%AA%BE%E0%AA%B0%E0%AA%BE%E0%AA%AF%E0%AA%A3+%E0%AA%95%E0%AA%A5%E0%AA%BE%0A%E0%AA%B8%E0%AA%B5%E0%AA%BE%E0%AA%B0%E0%AB%87+%E0%AB%A7%E0%AB%A6%3A%E0%AB%A9%E0%AB%A6+%E0%AA%B8%E0%AB%80%E0%AA%AE%E0%AA%82%E0%AA%A4+%E0%AA%AE%E0%AB%81%E0%AA%B9%E0%AB%82%E0%AA%B0%E0%AB%8D%E0%AA%A4%0A%E0%AA%AC%E0%AA%AA%E0%AB%8B%E0%AA%B0%E0%AB%87+%E0%AB%A7%E0%AB%A8%3A%E0%AB%A6%E0%AB%A6+%E0%AA%9C%E0%AA%AE%E0%AA%A3%E0%AA%B5%E0%AA%BE%E0%AA%B0%0A%E0%AA%B8%E0%AA%BE%E0%AA%82%E0%AA%9C%E0%AB%87+%E0%AB%AD%3A%E0%AB%A6%E0%AB%A6+%E0%AA%AC%E0%AB%87%E0%AA%AC%E0%AB%80+%E0%AA%B6%E0%AA%BE%E0%AA%B5%E0%AA%B0+%26+%E0%AA%A1%E0%AB%80%E0%AA%9C%E0%AB%87+%E0%AA%A8%E0%AA%BE%E0%AA%88%E0%AA%9F%0A%0A%E0%AA%A8%E0%AA%95%E0%AA%B6%E0%AB%8B%3A+https%3A%2F%2Fwww.google.com%2Fmaps%2Fdir%2F%2FChhaya%2BMul%2BThanki%2BSamaj%2C%2B360578%2C%2BVacha%2BRam%2BNagar%2C%2BChhaya%2C%2BPorbandar%2C%2BGujarat%2B360575%2F%4021.643264%2C69.6385536%2C14z%2Fdata%3D%214m8%214m7%211m0%211m5%211m1%211s0x39563493c2c2f86f%3A0xf8ae58c4047eec5f%212m2%211d69.6377056%212d21.6280943%3Fhl%3Den-IN%26entry%3Dttu%26g_ep%3DEgoyMDI2MTIxMy4wIKXMDSoASAFQAw%253D%253D" target="_blank" rel="noopener"><i class="gem"></i><span class="foil" data-t="કેલેન્ડરમાં ઉમેરો">કેલેન્ડરમાં ઉમેરો</span><i class="gem"></i><i class="drop"></i></a>
     </div>
   </div>
 </section>
@@ -503,8 +502,8 @@ html.ritual #abhishek{touch-action:none}
           <p><span class="rel">ફઈ-ફુઆ</span><b>મિતલ &amp; મહેશ</b></p>
         </div>
       </div>
-      <p class="tahuko"><span>ટહુકો</span><br>મારી મમ્મીના ખોળો ભરવાના આ શુભ પ્રસંગે<br>આપ સૌ જરૂર પધારજો<em>— આપનો નાનકડો મહેમાન 👣</em></p>
-      <p class="kids">નાનકડા મહેમાન, જલ્દી આવ…<br>અમારે તારી સાથે રમવું છે! 🎈<em>— મનશ્રી, કાવ્યા અને હેત</em></p>
+      <p class="tahuko"><span>ટહુકો</span><br>મારી મમ્મીના ખોળો ભરવાના આ શુભ પ્રસંગે<br>આપ સૌ જરૂર પધારજો<em>આપનો નાનકડો મહેમાન 👣</em></p>
+      <p class="kids">નાનકડા મહેમાન, જલ્દી આવ…<br>અમારે તારી સાથે રમવું છે! 🎈<em>મનશ્રી, કાવ્યા અને હેત</em></p>
     </div>
   </div>
   <p class="foot"><span class="foil" data-t="ૐ નમઃ શિવાય">ૐ નમઃ શિવાય</span></p>
