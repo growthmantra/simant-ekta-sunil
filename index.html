@@ -207,21 +207,6 @@ html.ritual #abhishek{touch-action:none}
 .cd b{display:block;font-family:'Noto Serif Gujarati',serif;font-size:clamp(26px,8vw,36px);font-weight:700;line-height:1.2}
 .cd span{font-size:13px;color:var(--muted)}
 
-/* 7 · rsvp */
-.rsvp-card{padding:42px 24px 34px;border-radius:28px;background:radial-gradient(120% 100% at 50% 0%,rgba(241,207,116,.16),rgba(255,255,255,.02) 60%);border:1px solid rgba(212,168,74,.4)}
-.rsvp-card h2{font-family:'Noto Serif Gujarati',serif;font-weight:800;font-size:clamp(28px,8vw,38px);line-height:1.35}
-.rsvp-card p{margin-top:10px;color:#e8dcc2;font-size:16px}
-.rsvp-btns{display:flex;flex-direction:column;align-items:center}
-.rsvp-btns .btn{margin-top:12px}
-.jbtn{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:14px;min-width:272px;margin-top:22px;padding:12px 22px 13px;border-radius:999px;text-decoration:none;font-family:'Noto Serif Gujarati',serif;font-weight:800;font-size:21px;line-height:1.2;border:5px solid transparent;--g:linear-gradient(180deg,#fff5cf 0%,#f6cd5c 20%,#b07a1d 46%,#ffe39a 66%,#c88f27 84%,#7a5214 100%);background:radial-gradient(120% 170% at 50% 0%,#b01d35,#62091a 55%,#2e030b) padding-box,var(--g) border-box;box-shadow:0 0 0 1px #3a2406,0 12px 26px -8px rgba(0,0,0,.85),0 0 28px rgba(243,200,110,.3),inset 0 3px 10px rgba(0,0,0,.6);transition:transform .15s}
-.jbtn.emerald{background:radial-gradient(120% 170% at 50% 0%,#14805a,#074a32 55%,#022114) padding-box,var(--g) border-box}
-.jbtn::before{content:"";position:absolute;inset:3px;z-index:-1;border-radius:inherit;border:2.5px dotted rgba(255,228,150,.95);pointer-events:none}
-.jbtn:active{transform:scale(.96)}
-.jbtn+.jbtn{margin-top:30px}
-.jbtn .gem{flex:none;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 9%,#ff7b90 20%,#d0153a 52%,#5a0010);box-shadow:0 0 0 2px #f3d27a,0 0 0 3.2px #6b440d,0 0 9px rgba(255,80,110,.65)}
-.jbtn.emerald .gem{background:radial-gradient(circle at 35% 30%,#fff 0 9%,#7dffc0 20%,#11a463 52%,#003d1f);box-shadow:0 0 0 2px #f3d27a,0 0 0 3.2px #6b440d,0 0 9px rgba(80,255,170,.55)}
-.jbtn .drop{position:absolute;left:50%;top:100%;width:12px;height:16px;margin:4px 0 0 -6px;border-radius:50% 50% 50% 50%/42% 42% 58% 58%;background:radial-gradient(circle at 35% 30%,#fff 0 12%,#f3eee2 40%,#c9bca2);box-shadow:0 3px 5px rgba(0,0,0,.5);transform-origin:50% -8px;animation:swing 2.6s ease-in-out infinite}
-.jbtn .drop::before{content:"";position:absolute;left:50%;top:-8px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3c4,#d9a136 60%,#7a5214)}
 @keyframes swing{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}
 
 /* 8 · sunrise */
@@ -287,12 +272,12 @@ html.ritual #abhishek{touch-action:none}
 .kailash,.mahadev,.corridor,.sunrise,.mandala{will-change:transform}
 .lite .glint,.lite .t-shine{display:none}
 .lite .foil::after,.lite .rays{animation:none}
-@media (prefers-reduced-motion:reduce){.glint{display:none}.foil::after,.rays,.t-float,.t-shine::before,.waves i,.damru-img,.jbtn .drop{animation:none}}
+@media (prefers-reduced-motion:reduce){.glint{display:none}.foil::after,.rays,.t-float,.t-shine::before,.waves i,.damru-img{animation:none}}
 
-/* ---------- rsvp shine border + countdown tick ---------- */
+/* ---------- card shine border + countdown tick ---------- */
 @property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
-.rsvp-card,.close-card{position:relative;isolation:isolate}
-.rsvp-card::before,.close-card::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.6px;background:linear-gradient(160deg,#fff2c4,#d9a441 30%,#8a5a14 55%,#e8bd5a 78%,#fff0c0);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.close-card{position:relative;isolation:isolate}
+.close-card::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.6px;background:linear-gradient(160deg,#fff2c4,#d9a441 30%,#8a5a14 55%,#e8bd5a 78%,#fff0c0);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
 @keyframes spinA{to{--a:360deg}}
 .cd b.tick{animation:tick .5s cubic-bezier(.2,.8,.2,1)}
 @keyframes tick{from{transform:translateY(-35%) scale(1.1);opacity:.2}to{transform:none;opacity:1}}
@@ -455,7 +440,6 @@ html.ritual #abhishek{touch-action:none}
         <h3>સ્થળ</h3>
         <p class="ev-place">થાનકી ભાઈની વંડી</p>
         <p class="ev-desc">દેવજી ચોક, છાયા, ૩૬૦૫૭૮</p>
-        <a class="jbtn ruby" href="https://www.google.com/maps/dir//Chhaya+Mul+Thanki+Samaj,+360578,+Vacha+Ram+Nagar,+Chhaya,+Porbandar,+Gujarat+360575/@21.643264,69.6385536,14z/data=!4m8!4m7!1m0!1m5!1m1!1s0x39563493c2c2f86f:0xf8ae58c4047eec5f!2m2!1d69.6377056!2d21.6280943?hl=en-IN&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener"><i class="gem"></i><span class="foil" data-t="નકશો ખોલો">નકશો ખોલો</span><i class="gem"></i><i class="drop"></i></a>
       </article>
     </div>
   </div>
@@ -473,19 +457,7 @@ html.ritual #abhishek{touch-action:none}
   </div>
 </section>
 
-<!-- 7 · RSVP -->
-<section id="rsvp" class="block">
-  <div class="rsvp-card" data-reveal>
-    <img class="orn-crest" src="art/orn_crest.webp" alt="">
-    <h2><span class="foil" data-t="આપની હાજરી જણાવશો">આપની હાજરી જણાવશો</span></h2>
-    <p>આપના આવવાથી અમારો આનંદ બમણો થશે</p>
-    <div class="rsvp-btns">
-      <a class="jbtn ruby" href="https://wa.me/919898902958?text=%E0%AA%9C%E0%AA%AF%20%E0%AA%AE%E0%AA%B9%E0%AA%BE%E0%AA%A6%E0%AB%87%E0%AA%B5%20%F0%9F%99%8F%0A%E0%AA%8F%E0%AA%95%E0%AA%A4%E0%AA%BE%20%26%20%E0%AA%B8%E0%AB%81%E0%AA%A8%E0%AB%80%E0%AA%B2%E0%AA%A8%E0%AA%BE%20%E0%AA%B8%E0%AB%80%E0%AA%AE%E0%AA%82%E0%AA%A4%20%E0%AA%B8%E0%AA%82%E0%AA%B8%E0%AB%8D%E0%AA%95%E0%AA%BE%E0%AA%B0%20%28%E0%AB%A7%E0%AB%AD%20%E0%AA%9C%E0%AA%BE%E0%AA%A8%E0%AB%8D%E0%AA%AF%E0%AB%81%E0%AA%86%E0%AA%B0%E0%AB%80%20%E0%AB%A8%E0%AB%A6%E0%AB%A8%E0%AB%AD%29%20%E0%AA%AE%E0%AA%BE%E0%AA%82%20%E0%AA%85%E0%AA%AE%E0%AB%87%20%E0%AA%9C%E0%AA%B0%E0%AB%82%E0%AA%B0%20%E0%AA%86%E0%AA%B5%E0%AB%80%E0%AA%B6%E0%AB%81%E0%AA%82.%0A%0A%E0%AA%A8%E0%AA%BE%E0%AA%AE%3A%20" target="_blank" rel="noopener"><i class="gem"></i><span class="foil" data-t="જરૂર આવીશું">જરૂર આવીશું</span><i class="gem"></i><i class="drop"></i></a>
-    </div>
-  </div>
-</section>
-
-<!-- 8 · SUNRISE CLOSING -->
+<!-- 7 · SUNRISE CLOSING -->
 <section id="closing" class="scene">
   <img class="bgimg fade-top sunrise" src="art/8_sunrise.webp" alt="" loading="lazy">
   <div class="sun-dark"></div>
@@ -523,7 +495,7 @@ html.ritual #abhishek{touch-action:none}
 /* ================= small builders ================= */
 const LITE=(navigator.hardwareConcurrency||8)<=4||(navigator.deviceMemory||8)<=3||matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(LITE)document.documentElement.classList.add('lite');
-document.querySelectorAll('.h-names .foil,.har .foil,.nimantrak .foil,.rsvp-card h2 .foil').forEach((f,i)=>{const n=1;for(let g=0;g<n;g++){const e=document.createElement('i');e.className='glint';e.setAttribute('aria-hidden','true');e.style.left=(18+((i*37+g*41)%64))+'%';e.style.top=(34+((i*23+g*19)%26))+'%';e.style.setProperty('--gd',(4+((i+g)%4)*.7)+'s');e.style.setProperty('--gl',(((i*1.3+g*2.1)%4)).toFixed(1)+'s');f.appendChild(e);}});
+document.querySelectorAll('.h-names .foil,.har .foil,.nimantrak .foil').forEach((f,i)=>{const n=1;for(let g=0;g<n;g++){const e=document.createElement('i');e.className='glint';e.setAttribute('aria-hidden','true');e.style.left=(18+((i*37+g*41)%64))+'%';e.style.top=(34+((i*23+g*19)%26))+'%';e.style.setProperty('--gd',(4+((i+g)%4)*.7)+'s');e.style.setProperty('--gl',(((i*1.3+g*2.1)%4)).toFixed(1)+'s');f.appendChild(e);}});
 document.querySelectorAll('.tripundra').forEach(t=>t.innerHTML='<g fill="#e4ddcc"><rect class="tl" x="8" y="8" width="144" height="4.6" rx="2.3"/><rect class="tl" x="8" y="17.7" width="144" height="4.6" rx="2.3"/><rect class="tl" x="8" y="27.4" width="144" height="4.6" rx="2.3"/></g><circle class="td" cx="80" cy="20" r="5.6" fill="#c0392b"/>');
 document.querySelectorAll('.mandala').forEach(m=>{let g='';const ring=(n,r,f)=>{for(let i=0;i<n;i++)g+=`<g transform="rotate(${i*360/n} 100 100)">${f(r)}</g>`;};
   ring(16,0,()=>'<path d="M100 18C108 34 108 46 100 56C92 46 92 34 100 18Z" fill="none" stroke="#f1cf74" stroke-width="1.1"/>');
